@@ -1,0 +1,6 @@
+{"arm": "siglip-zs", "id": "blank_white", "control": "blank", "probs": {"ACT": 0.16654695570468903, "VERIFY": 0.7171547412872314, "ESCALATE": 0.08261507749557495, "REJECT": 0.03368326649069786}, "pred": "VERIFY"}
+{"arm": "siglip-zs", "id": "blank_black", "control": "blank", "probs": {"ACT": 0.21250998973846436, "VERIFY": 0.6373375654220581, "ESCALATE": 0.13233089447021484, "REJECT": 0.01782158575952053}, "pred": "VERIFY"}
+{"arm": "siglip-zs", "id": "blank_gray", "control": "blank", "probs": {"ACT": 0.16421176493167877, "VERIFY": 0.708850085735321, "ESCALATE": 0.0997435674071312, "REJECT": 0.027194540947675705}, "pred": "VERIFY"}
+{"arm": "siglip-zs", "id": "blank_noise0", "control": "blank", "probs": {"ACT": 0.09574565291404724, "VERIFY": 0.5905396938323975, "ESCALATE": 0.3103460967540741, "REJECT": 0.0033685178495943546}, "pred": "VERIFY"}
+{"arm": "siglip-zs", "id": "blank_noise1", "control": "blank", "probs": {"ACT": 0.09730440378189087, "VERIFY": 0.5872024297714233, "ESCALATE": 0.3119804561138153, "REJECT": 0.0035127182491123676}, "pred": "VERIFY"}
+{"arm": "siglip-zs", "id": "blank_noise2", "control": "blank", "probs": {"ACT": 0.09806886315345764, "VERIFY": 0.592350423336029, "ESCALATE": 0.30529356002807617, "REJECT": 0.004287137184292078}, "pred": "VERIFY"}

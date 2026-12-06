@@ -1,0 +1,6 @@
+numpy
+matplotlib
+Pillow
+playwright
+torch
+transformers

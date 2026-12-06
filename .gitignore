@@ -1,0 +1,27 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.log
+*.pt
+*.bin
+*.safetensors
+*.gguf
+hf-cache/
+models/
+data/*.png
+data/*.jpg
+data/*.jpeg
+*.zip
+*.parquet
+*.tar
+*.npz
+kernel-metadata.json
+.DS_Store
+# Generated screenshots and browser output
+data/**/*.png
+data/**/*.jpg
+data/**/*.jpeg
+data/generated/
